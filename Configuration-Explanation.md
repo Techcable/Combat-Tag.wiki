@@ -1,7 +1,8 @@
 The current config file is settings.prop
 
 Default configuration:
-<npcDieAfterTime=false
+<
+npcDieAfterTime=false
 tagMessageDamaged=You have been hit by [player]. Type /ct to check your remaining tag time.
 blockEditWhileTagged=true
 blockCreativeTagging=true
@@ -24,7 +25,8 @@ blockEnderPearl=false
 tagMessageDamager=You have hit [player]. Type /ct to check your remaining tag time.
 blockFlying=false
 playerTag=true
-DropTagOnKick=true> 
+DropTagOnKick=true
+> 
 
  
  
