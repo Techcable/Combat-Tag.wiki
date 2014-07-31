@@ -1,33 +1,32 @@
 The current config file is settings.prop
 
 Default configuration:
-> #
-> #Sat May 24 15:59:27 EDT 2014
-> npcDieAfterTime=false
-> tagMessageDamaged=You have been hit by [player]. Type /ct to check your remaining tag time.
-> blockEditWhileTagged=true
-> blockCreativeTagging=true
-> dontSpawnInWG=false
-> Enable-Debugging=false
-> onlyDamagerTagged=false
-> Version=6.1.4
-> commandMessageTagged=You are in combat for [time] seconds.
-> npcDespawnTime=-1
-> commandMessageNotTagged=You are not currently in combat.
-> disabledCommands=[]
-> InstaKill=false
-> npcName=PvpLogger
-> sendMessageWhenTagged=false
-> blockTeleport=false
-> Tag-Duration=10
-> disabledWorlds=[exampleWorld,exampleWorld2]
-> mobTag=false
-> blockEnderPearl=false
-> tagMessageDamager=You have hit [player]. Type /ct to check your remaining tag time.
-> blockFlying=false
-> playerTag=true
-> DropTagOnKick=true
-***
+#
+#Sat May 24 15:59:27 EDT 2014
+npcDieAfterTime=false
+tagMessageDamaged=You have been hit by [player]. Type /ct to check your remaining tag time.
+blockEditWhileTagged=true
+blockCreativeTagging=true
+dontSpawnInWG=false
+Enable-Debugging=false
+onlyDamagerTagged=false
+Version=6.1.4
+commandMessageTagged=You are in combat for [time] seconds.
+npcDespawnTime=-1
+commandMessageNotTagged=You are not currently in combat.
+disabledCommands=[]
+InstaKill=false
+npcName=PvpLogger
+sendMessageWhenTagged=false
+blockTeleport=false
+Tag-Duration=10
+disabledWorlds=[exampleWorld,exampleWorld2]
+mobTag=false
+blockEnderPearl=false
+tagMessageDamager=You have hit [player]. Type /ct to check your remaining tag time.
+blockFlying=false
+playerTag=true
+DropTagOnKick=true
 
  
  
