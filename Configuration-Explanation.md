@@ -27,6 +27,8 @@ Default configuration:
 > blockFlying=false
 > playerTag=true
 > DropTagOnKick=true
+***
+
  
  
 What each does:
