@@ -1,5 +1,5 @@
 Available methods:
-<<code java>>
+<code java>
 	/**
 	 * Checks to see if the player is in combat. The combat time can be configured by the server owner
 	 * If the player has died while in combat the player is no longer considered in combat and as such will return false
@@ -43,4 +43,4 @@ Available methods:
 	 * @return String value of option
 	 */
 	public String getConfigOption(String configKey)
-<</code>>
+</code>
