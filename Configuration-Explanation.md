@@ -1,6 +1,6 @@
 The current config file is settings.prop
 
-Default configuration:
+Default configuration:  
 npcDieAfterTime=false  
 tagMessageDamaged=You have been hit by [player]. Type /ct to check your remaining tag time.  
 blockEditWhileTagged=true  
