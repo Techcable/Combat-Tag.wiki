@@ -1,10 +1,8 @@
 basic code to use the api
-<<code java>>
-                CombatTagApi combatApi;
-		if(getServer().getPluginManager().getPlugin("CombatTag") != null){
-			combatApi = new CombatTagApi((CombatTag)getServer().getPluginManager().getPlugin("CombatTag")); 
-		}
-<</code>>
+`CombatTagApi combatApi;`
+`if(getServer().getPluginManager().getPlugin("CombatTag") != null){`
+     `combatApi = new CombatTagApi((CombatTag)getServer().getPluginManager().getPlugin("CombatTag"));`
+`}`
 
 Available methods:
 <<code java>>
