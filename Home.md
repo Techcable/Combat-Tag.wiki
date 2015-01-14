@@ -49,6 +49,9 @@ All "ct" can be replaced with "combattag"
 - **combattag.command** -- Allow player to modify disabled commands from in game
 - **combattag.alert** -- Alert people with this permission of a person logging out while in pvp
 
+##Issues
+**ALL ISSUES AND FEATURE REQUESTS MUST GO [HERE](http://dev.bukkit.org/bukkit-plugins/combat-tag/tickets/)**
+
 ##Configuration
 An Explanation of the config file options is avaliable [here](http://dev.bukkit.org/server-mods/combat-tag/pages/config-file/)
 
